@@ -1,0 +1,39 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "Photos with GPS coordinates in the name",
+  "rules": [
+    {
+      "type": "newname",
+      "enabled": true,
+      "template": "<EXIF:DateTimeOriginal:%Y%m%d>_<GPS:LatLon:4>",
+      "apply_to": "name"
+    },
+    {
+      "type": "replace",
+      "enabled": true,
+      "find": "_$",
+      "replace": "_no-gps",
+      "match_mode": "regex",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "apply_to": "name"
+    },
+    {
+      "type": "renumber",
+      "enabled": true,
+      "mode": "sequence",
+      "placement": "suffix",
+      "index": 0,
+      "start": 1,
+      "step": 1,
+      "padding": 3,
+      "separator": "_",
+      "prefix_text": "",
+      "suffix_text": "",
+      "reset": "global",
+      "which": "first",
+      "offset": 0
+    }
+  ]
+}

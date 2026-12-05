@@ -1,0 +1,17 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "Folders (Files and folders mode): modified date prefix",
+  "rules": [
+    {
+      "type": "insert",
+      "enabled": true,
+      "text": "<Date:%Y-%m> ",
+      "where": "start",
+      "position": 0,
+      "from_end": false,
+      "anchor": "",
+      "apply_to": "name"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "2. Title Case sul nome, estensione minuscola",
+  "rules": [
+    {
+      "type": "case",
+      "enabled": true,
+      "mode": "title",
+      "apply_to": "name",
+      "ext_mode": "lower"
+    }
+  ]
+}

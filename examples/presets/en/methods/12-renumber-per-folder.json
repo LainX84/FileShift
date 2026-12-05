@@ -1,0 +1,23 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "12. Numbering 001, 002… restarting in each folder",
+  "rules": [
+    {
+      "type": "renumber",
+      "enabled": true,
+      "mode": "sequence",
+      "placement": "prefix",
+      "index": 0,
+      "start": 1,
+      "step": 1,
+      "padding": 3,
+      "separator": " - ",
+      "prefix_text": "",
+      "suffix_text": "",
+      "reset": "folder",
+      "which": "first",
+      "offset": 0
+    }
+  ]
+}

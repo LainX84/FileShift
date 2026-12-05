@@ -1,0 +1,23 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "Musica: 01 - Artista - Titolo (tag ID3)",
+  "rules": [
+    {
+      "type": "newname",
+      "enabled": true,
+      "template": "<ID3:Track:2> - <ID3:Artist> - <ID3:Title>",
+      "apply_to": "name"
+    },
+    {
+      "type": "replace",
+      "enabled": true,
+      "find": "^[\\s-]+$",
+      "replace": "<Name>",
+      "match_mode": "regex",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "apply_to": "name"
+    }
+  ]
+}

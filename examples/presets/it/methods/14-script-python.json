@@ -1,0 +1,15 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "14. Script Python con stato condiviso nel batch",
+  "rules": [
+    {
+      "type": "script",
+      "enabled": true,
+      "language": "python",
+      "code": "# Variabili: name (senza estensione), ext, info (dict), state (dict del batch)\n# Funzioni:  tag(\"<Dir>\") per usare qualsiasi tag.  Moduli: re, datetime, math, unicodedata\n# Restituisci il nuovo nome (str), (nome, ext) oppure modifica name/ext.\nname = re.sub(r\"[_.]+\", \" \", name).strip()\nif info[\"index\"] == 0:\n    state[\"visti\"] = 0\nstate[\"visti\"] += 1\nreturn f\"{state['visti']:03d} - {name}\"\n",
+      "timeout_ms": 2000,
+      "max_errors": 25
+    }
+  ]
+}

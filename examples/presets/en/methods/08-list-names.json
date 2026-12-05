@@ -1,0 +1,16 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "8. Names from list (edit the text or point to a file)",
+  "rules": [
+    {
+      "type": "list_names",
+      "enabled": true,
+      "names": "Introduction\nChapter one\nChapter two\nConclusions\n",
+      "file": "",
+      "apply_to": "name",
+      "skip_empty": true,
+      "scope": "global"
+    }
+  ]
+}

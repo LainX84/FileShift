@@ -1,0 +1,20 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "10. Data di modifica e creazione = data di scatto EXIF",
+  "rules": [
+    {
+      "type": "timestamp",
+      "enabled": true,
+      "source": "exif",
+      "fixed": "2024-01-01 12:00:00",
+      "template": "<EXIF:DateTimeOriginal:%Y-%m-%d %H:%M:%S>",
+      "template_format": "%Y-%m-%d %H:%M:%S",
+      "offset_minutes": 0,
+      "set_modified": true,
+      "set_accessed": false,
+      "set_created": true,
+      "if_missing": "skip"
+    }
+  ]
+}

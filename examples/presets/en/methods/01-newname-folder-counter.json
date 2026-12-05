@@ -1,0 +1,13 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "1. New name with tags: <Dir> - <DirCounter:001>",
+  "rules": [
+    {
+      "type": "newname",
+      "enabled": true,
+      "template": "<Dir> - <DirCounter:001>",
+      "apply_to": "name"
+    }
+  ]
+}

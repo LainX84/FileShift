@@ -1,0 +1,20 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "Pagine numerate a 3 cifre per cartella (01.webp -> 001.webp)",
+  "rules": [
+    {
+      "type": "newname",
+      "enabled": true,
+      "template": "<DirCounter:001>",
+      "apply_to": "name"
+    },
+    {
+      "type": "case",
+      "enabled": true,
+      "mode": "lower",
+      "apply_to": "ext",
+      "ext_mode": "keep"
+    }
+  ]
+}

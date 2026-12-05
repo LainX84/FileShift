@@ -1,0 +1,17 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "5. Date GG-MM-AAAA -> AAAA-MM-GG (regex con gruppi)",
+  "rules": [
+    {
+      "type": "replace",
+      "enabled": true,
+      "find": "(\\d{2})[-_.](\\d{2})[-_.](\\d{4})",
+      "replace": "$3-$2-$1",
+      "match_mode": "regex",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "apply_to": "name"
+    }
+  ]
+}

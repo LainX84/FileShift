@@ -1,0 +1,16 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "8. Nomi da elenco (modifica il testo o indica un file)",
+  "rules": [
+    {
+      "type": "list_names",
+      "enabled": true,
+      "names": "Introduzione\nCapitolo uno\nCapitolo due\nConclusioni\n",
+      "file": "",
+      "apply_to": "name",
+      "skip_empty": true,
+      "scope": "global"
+    }
+  ]
+}

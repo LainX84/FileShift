@@ -1,0 +1,17 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "13. 'Artist - Title' -> 'Title - Artist'",
+  "rules": [
+    {
+      "type": "swap",
+      "enabled": true,
+      "mode": "parts",
+      "separator": " - ",
+      "use_regex": false,
+      "occurrence": "first",
+      "new_separator": "",
+      "keep_ext": true
+    }
+  ]
+}

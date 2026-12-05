@@ -1,0 +1,37 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "4. Rimuovi ' (copia)', '[...]' e ' (n)' (wildcard + regex)",
+  "rules": [
+    {
+      "type": "remove_pattern",
+      "enabled": true,
+      "pattern": " - Copia",
+      "match_mode": "literal",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "collapse_spaces": true,
+      "apply_to": "name"
+    },
+    {
+      "type": "remove_pattern",
+      "enabled": true,
+      "pattern": "[*]",
+      "match_mode": "wildcard",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "collapse_spaces": true,
+      "apply_to": "name"
+    },
+    {
+      "type": "remove_pattern",
+      "enabled": true,
+      "pattern": "\\s*\\(\\d+\\)$",
+      "match_mode": "regex",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "collapse_spaces": true,
+      "apply_to": "name"
+    }
+  ]
+}

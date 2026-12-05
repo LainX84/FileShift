@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fileshift"
+version = "1.0.0"
+description = "Rinomina massiva di file e cartelle (50.000+): veloce, sicura e annullabile"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "LainX84" }]
+keywords = ["rename", "batch", "renamer", "file", "exif", "id3", "pyside6", "cli"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Environment :: X11 Applications :: Qt",
+  "Environment :: Console",
+  "Topic :: Utilities",
+]
+dependencies = ["PySide6>=6.5"]
+
+[project.urls]
+Homepage = "https://github.com/LainX84/FileShift"
+Download = "https://github.com/LainX84/FileShift/releases/latest"
+Issues = "https://github.com/LainX84/FileShift/issues"
+Changelog = "https://github.com/LainX84/FileShift/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+metadata = ["Pillow>=10", "mutagen>=1.47", "pymediainfo>=6.1"]
+js = ["quickjs>=1.19"]
+dev = ["pytest>=8", "Pillow>=10", "mutagen>=1.47", "pyinstaller>=6.6", "ruff>=0.5"]
+
+[project.scripts]
+fileshift = "fileshift.cli:main"
+
+[project.gui-scripts]
+fileshift-gui = "fileshift.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fileshift = ["lang/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["perf: test di performance con 50.000+ elementi"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E731", "B008"]

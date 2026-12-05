@@ -1,0 +1,35 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "Clean-up: underscores/dots to spaces, multiple spaces, Title Case",
+  "rules": [
+    {
+      "type": "replace",
+      "enabled": true,
+      "find": "[_.]+",
+      "replace": " ",
+      "match_mode": "regex",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "apply_to": "name"
+    },
+    {
+      "type": "trim",
+      "enabled": true,
+      "strip": "both",
+      "strip_chars": "",
+      "collapse_spaces": true,
+      "remove_chars": "",
+      "max_length": 0,
+      "max_path": 0,
+      "apply_to": "name"
+    },
+    {
+      "type": "case",
+      "enabled": true,
+      "mode": "title",
+      "apply_to": "name",
+      "ext_mode": "lower"
+    }
+  ]
+}

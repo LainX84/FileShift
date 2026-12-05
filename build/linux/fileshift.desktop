@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=FileShift
+GenericName=Rinomina file
+Comment=Rinomina massiva di file, veloce e sicura
+Exec=FileShift %F
+Icon=fileshift
+Terminal=false
+Categories=Utility;FileTools;Qt;
+Keywords=rename;batch;rinomina;file;
+MimeType=inode/directory;
+StartupWMClass=FileShift

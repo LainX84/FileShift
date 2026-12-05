@@ -1,0 +1,11 @@
+# Runtime
+PySide6>=6.5
+
+# Metadati (facoltativi ma consigliati)
+Pillow>=10.0        # EXIF e GPS delle immagini
+mutagen>=1.47       # tag audio ID3/FLAC/OGG/M4A e durata
+
+# Facoltativi aggiuntivi:
+# pymediainfo>=6.1  # metadati video (su Linux serve anche: sudo apt install libmediainfo0v5)
+#                   # in alternativa basta avere 'ffprobe' (FFmpeg) nel PATH
+# quickjs>=1.19     # JavaScript in-process per il metodo Script (in alternativa: Node.js nel PATH)

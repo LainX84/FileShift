@@ -1,0 +1,59 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "Foto: data di scatto EXIF + contatore, date del file allineate",
+  "rules": [
+    {
+      "type": "newname",
+      "enabled": true,
+      "template": "<EXIF:DateTimeOriginal:%Y-%m-%d_%H%M%S>",
+      "apply_to": "name"
+    },
+    {
+      "type": "replace",
+      "enabled": true,
+      "find": "^$",
+      "replace": "senza-exif_<Name>",
+      "match_mode": "regex",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "apply_to": "name"
+    },
+    {
+      "type": "renumber",
+      "enabled": true,
+      "mode": "sequence",
+      "placement": "suffix",
+      "index": 0,
+      "start": 1,
+      "step": 1,
+      "padding": 3,
+      "separator": "_",
+      "prefix_text": "",
+      "suffix_text": "",
+      "reset": "folder",
+      "which": "first",
+      "offset": 0
+    },
+    {
+      "type": "case",
+      "enabled": true,
+      "mode": "lower",
+      "apply_to": "ext",
+      "ext_mode": "keep"
+    },
+    {
+      "type": "timestamp",
+      "enabled": true,
+      "source": "exif",
+      "fixed": "2024-01-01 12:00:00",
+      "template": "<EXIF:DateTimeOriginal:%Y-%m-%d %H:%M:%S>",
+      "template_format": "%Y-%m-%d %H:%M:%S",
+      "offset_minutes": 0,
+      "set_modified": true,
+      "set_accessed": false,
+      "set_created": false,
+      "if_missing": "skip"
+    }
+  ]
+}

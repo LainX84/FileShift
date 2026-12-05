@@ -1,0 +1,17 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "6. Inserisci il nome della cartella all'inizio",
+  "rules": [
+    {
+      "type": "insert",
+      "enabled": true,
+      "text": "<Dir> - ",
+      "where": "start",
+      "position": 0,
+      "from_end": false,
+      "anchor": "",
+      "apply_to": "name"
+    }
+  ]
+}

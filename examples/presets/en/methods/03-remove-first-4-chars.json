@@ -1,0 +1,17 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "3. Remove the first 4 characters (e.g. 'IMG_')",
+  "rules": [
+    {
+      "type": "remove",
+      "enabled": true,
+      "mode": "count",
+      "position": 0,
+      "count": 4,
+      "end": 1,
+      "from_end": false,
+      "apply_to": "name"
+    }
+  ]
+}

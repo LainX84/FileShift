@@ -1,0 +1,22 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "7. Sposta una data AAAA-MM-GG alla fine del nome",
+  "rules": [
+    {
+      "type": "move",
+      "enabled": true,
+      "source": "pattern",
+      "pattern": "\\d{4}-\\d{2}-\\d{2}",
+      "match_mode": "regex",
+      "case_sensitive": false,
+      "start": 0,
+      "count": 1,
+      "target": "end",
+      "target_index": 0,
+      "separator": " ",
+      "clean": true,
+      "apply_to": "name"
+    }
+  ]
+}

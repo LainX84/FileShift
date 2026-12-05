@@ -1,0 +1,60 @@
+# --- Python -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.python-version
+
+# --- Ambienti virtuali --------------------------------------------------
+.venv/
+venv/
+env/
+.venv-build/
+ENV/
+
+# --- Build PyInstaller / Nuitka -----------------------------------------
+# ATTENZIONE: la cartella build/ contiene gli script di build ed è versionata.
+# Gli artefatti vanno in dist/ e .build-cache/
+dist/
+.build-cache/
+build/lib/
+build/bdist.*/
+*.spec
+*.build/
+*.dist/
+*.onefile-build/
+nuitka-crash-report.xml
+*.dmg
+*.AppImage
+
+# --- Test / tool --------------------------------------------------------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# --- Dati runtime, test e log -------------------------------------------
+data/
+portable.txt
+FileShift.portable
+test-files/
+*.log
+*.jsonl
+*.tmp
+~fs*.tmp
+
+# --- Editor / OS --------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

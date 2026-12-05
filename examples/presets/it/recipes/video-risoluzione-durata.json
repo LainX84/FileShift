@@ -1,0 +1,27 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "Video: data, risoluzione e durata",
+  "rules": [
+    {
+      "type": "insert",
+      "enabled": true,
+      "text": " [<Video:Resolution> <Video:Duration>]",
+      "where": "end",
+      "position": 0,
+      "from_end": false,
+      "anchor": "",
+      "apply_to": "name"
+    },
+    {
+      "type": "remove_pattern",
+      "enabled": true,
+      "pattern": "\\s*\\[\\s*\\]",
+      "match_mode": "regex",
+      "case_sensitive": false,
+      "occurrence": "all",
+      "collapse_spaces": true,
+      "apply_to": "name"
+    }
+  ]
+}

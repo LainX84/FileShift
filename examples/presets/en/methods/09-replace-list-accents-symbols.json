@@ -1,0 +1,15 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "9. Multiple replacements: accents, symbols, separators",
+  "rules": [
+    {
+      "type": "replace_list",
+      "enabled": true,
+      "pairs": "# old -> new\n_ -> \" \"\n& -> and\nà -> a\nè -> e\né -> e\nì -> i\nò -> o\nù -> u\n",
+      "match_mode": "literal",
+      "case_sensitive": false,
+      "apply_to": "name"
+    }
+  ]
+}

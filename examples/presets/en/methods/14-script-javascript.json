@@ -1,0 +1,15 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "14. JavaScript script (Node.js or quickjs)",
+  "rules": [
+    {
+      "type": "script",
+      "enabled": true,
+      "language": "javascript",
+      "code": "// slug: lowercase, dashes, no accents\nreturn name.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '')\n  .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');\n",
+      "timeout_ms": 2000,
+      "max_errors": 25
+    }
+  ]
+}

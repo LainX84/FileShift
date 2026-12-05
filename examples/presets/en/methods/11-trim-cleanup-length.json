@@ -1,0 +1,18 @@
+{
+  "format": "fileshift-chain",
+  "version": 2,
+  "name": "11. Clean spaces/symbols and limit the path to 250 characters",
+  "rules": [
+    {
+      "type": "trim",
+      "enabled": true,
+      "strip": "both",
+      "strip_chars": "-_.",
+      "collapse_spaces": true,
+      "remove_chars": "#%{}~",
+      "max_length": 0,
+      "max_path": 250,
+      "apply_to": "name"
+    }
+  ]
+}
